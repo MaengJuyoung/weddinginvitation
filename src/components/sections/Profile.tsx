@@ -88,7 +88,7 @@ function Profile({
             {/* 신랑 소개 */}
             <li className={cx('profile')}>
               <div className={cx('profile-info')}>
-                <span className={cx('birth')}>93.07.17</span>
+                {/* <span className={cx('birth')}>93.07.17</span> */}
                 {/* <span className={cx('mbti')}>ISFP</span> */}
               </div>
               <div className={cx('profile-mbti')}>
@@ -131,7 +131,7 @@ function Profile({
             {/* 신부 소개 */}
             <li className={cx('profile')}>
               <div className={cx('profile-info')}>
-                <span className={cx('birth')}>00.01.18</span>
+                {/* <span className={cx('birth')}>00.01.18</span> */}
                 {/* <span className={cx('mbti')}>ESTJ</span> */}
               </div>
               <div className={cx('profile-mbti')}>
