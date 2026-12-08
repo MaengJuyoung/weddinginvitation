@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/weddinginvitation/static/css/main.f6be1336.css",
-    "main.js": "/weddinginvitation/static/js/main.b75ed984.js",
+    "main.css": "/weddinginvitation/static/css/main.f18222ad.css",
+    "main.js": "/weddinginvitation/static/js/main.9d62bceb.js",
     "static/js/453.92fbc60f.chunk.js": "/weddinginvitation/static/js/453.92fbc60f.chunk.js",
     "index.html": "/weddinginvitation/index.html",
-    "main.f6be1336.css.map": "/weddinginvitation/static/css/main.f6be1336.css.map",
-    "main.b75ed984.js.map": "/weddinginvitation/static/js/main.b75ed984.js.map",
+    "main.f18222ad.css.map": "/weddinginvitation/static/css/main.f18222ad.css.map",
+    "main.9d62bceb.js.map": "/weddinginvitation/static/js/main.9d62bceb.js.map",
     "453.92fbc60f.chunk.js.map": "/weddinginvitation/static/js/453.92fbc60f.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.f6be1336.css",
-    "static/js/main.b75ed984.js"
+    "static/css/main.f18222ad.css",
+    "static/js/main.9d62bceb.js"
   ]
 }
