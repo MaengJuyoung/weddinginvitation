@@ -54,6 +54,10 @@ function Map({ location }: { location: Location }) {
 
         const map = new window.kakao.maps.Map(mapContainer.current, options)
 
+        // 지도 이동 및 확대·축소 방지
+        map.setDraggable(false)
+        map.setZoomable(false)
+
         marker.setMap(map)
       })
     }
